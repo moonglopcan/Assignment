@@ -1,4 +1,4 @@
-# orgling
+# lucasalt
 
 A random D&amp;D character generator, written in Rust.
 
