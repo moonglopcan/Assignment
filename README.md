@@ -1,4 +1,4 @@
-# bag_of_tricks
+# orgling
 
 A random D&amp;D character generator, written in Rust.
 
